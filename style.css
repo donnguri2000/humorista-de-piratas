@@ -1,19 +1,20 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Noto+Serif+JP:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=MedievalSharp&family=UnifrakturMaguntia&family=Noto+Serif+JP:wght@400;700&display=swap');
 
 /* ========================
    CSS変数
 ======================== */
 :root {
-  --black:      #0a0a0a;
-  --dark:       #141414;
-  --gray:       #1c1c1c;
-  --white:      #f5f0e8;
-  --cream:      #e8e0d0;
-  --gold:       #c9a84c;
-  --muted:      #888888;
-  --font-serif: 'Noto Serif JP', serif;
-  --font-en:    'Cinzel', serif;
-  --ease:       cubic-bezier(0.16, 1, 0.3, 1);
+  --black:        #0a0a0a;
+  --dark:         #141414;
+  --gray:         #1c1c1c;
+  --white:        #f5f0e8;
+  --cream:        #e8e0d0;
+  --gold:         #c9a84c;
+  --muted:        #888888;
+  --font-serif:   'Noto Serif JP', serif;
+  --font-en:      'Cinzel', serif;
+  --font-gothic:  'UnifrakturMaguntia', cursive;
+  --ease:         cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 /* ========================
@@ -237,16 +238,16 @@ ul { list-style: none; }
 }
 .hero-title span {
   display: block;
-  font-family: var(--font-en);
-  font-size: clamp(1.6rem, 5.5vw, 3rem);
-  font-weight: 900;
+  font-family: var(--font-gothic);
+  font-size: clamp(2rem, 6.5vw, 3.8rem);
+  font-weight: 400;
   color: #1a1a1a;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
   white-space: nowrap;
 }
 .hero-kana {
   font-size: 0.8rem;
-  color: #777;
+  color: #1a1a1a;
   letter-spacing: 0.2em;
   margin-bottom: 1.8rem;
   opacity: 0;
