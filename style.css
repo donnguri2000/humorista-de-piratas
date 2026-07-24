@@ -387,6 +387,79 @@ ul { list-style: none; }
 .menu-item:last-child { border-bottom: none; }
 .menu-name { color: var(--white); }
 
+/* ショット・フードメニュー追加 */
+.menu-sub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 0;
+}
+
+.menu-sub-note {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-bottom: 1.2rem;
+}
+
+.menu-item--shot {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  padding: 0.7rem 0;
+}
+
+.menu-category {
+  font-size: 0.68rem;
+  color: var(--muted);
+  letter-spacing: 0.05em;
+}
+
+.menu-shot-price {
+  font-family: var(--font-en);
+  font-size: 1rem;
+  color: var(--gold);
+  margin-top: 0.1rem;
+}
+
+.menu-premium-desc {
+  font-size: 0.88rem;
+  color: #aaa;
+  line-height: 2;
+}
+
+.menu-premium-desc span {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 0.5rem;
+}
+
+.food-price-label {
+  font-family: var(--font-en);
+  font-size: 0.8rem;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid rgba(201,168,76,0.3);
+}
+
+.food-note {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-top: 1rem;
+}
+
+@media (max-width: 600px) {
+  .menu-sub-grid { grid-template-columns: 1fr; }
+  .food-grid { grid-template-columns: 1fr; }
+}
+
 /* ========================
    店舗情報
 ======================== */
